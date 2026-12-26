@@ -71,6 +71,7 @@ Add implementation screenshots inside the `screenshots` folder:
 4. Static website displayed in the browser.
 5. Watchtower container running (if implemented).
 
+
 ## Result
 
 Successfully deployed an Nginx static website using Docker Compose. Container management is simplified through a single configuration file, with optional automatic image updates using Watchtower.
@@ -78,3 +79,5 @@ Successfully deployed an Nginx static website using Docker Compose. Container ma
 ## Conclusion
 
 This project demonstrates how Docker Compose simplifies multi-container application deployment and management. It also introduces container monitoring and automatic image updates using Watchtower.
+
+

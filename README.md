@@ -27,31 +27,19 @@ An optional Watchtower service can be added to automatically check for and updat
 7. Start the services using Docker Compose.
 8. Verify the running containers and access the website through a browser.
 
-## Commands Used
+## Commands
 
-**Start the containers:**
-
-```bash
-docker compose up -d
-```
-
-**Check running containers:**
-
-```bash
-docker compose ps
-```
-
-**View container logs:**
-
-```bash
-docker compose logs
-```
-
-**Stop the containers:**
-
-```bash
-docker compose down
-```
+| Action | Command |
+|---|---|
+| Start dev | `docker compose up -d` |
+| Start prod | `docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d` |
+| With Watchtower | `docker compose --profile watchtower up -d` |
+| Logs | `docker compose logs -f` |
+| Watchtower logs | `docker compose logs watchtower` |
+| Stop | `docker compose down` |
+| Stop with Watchtower | `docker compose --profile watchtower down` |
+| List containers | `docker compose ps` |
+| Health check | `curl http://localhost:8080/health` |
 
 ## Access the Website
 

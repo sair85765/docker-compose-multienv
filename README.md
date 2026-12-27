@@ -61,15 +61,6 @@ Ensure that inbound port 80 is allowed in the EC2 Security Group.
 
 Watchtower monitors running containers and checks whether newer images are available. When configured, it can automatically update containers using newer images.
 
-## Screenshots
-
-Add implementation screenshots inside the `screenshots` folder:
-
-1. Docker Compose configuration.
-2. Successful Docker Compose execution.
-3. Running Nginx container.
-4. Static website displayed in the browser.
-5. Watchtower container running (if implemented).
 
 
 ## Result
